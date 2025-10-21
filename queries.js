@@ -1,15 +1,16 @@
 const Pool = require('pg').Pool
 var fs = require('fs');
 const pool = new Pool({
-    user: '',
-    host: '',
-    database: 'api',
-    password: '',
+    user: 'postgres',
+    host: 'localhost',
+    database: 'my_bd',
+    password: '1234',
     port: 5432,
-    ssl: {
-    	ca: fs.readFileSync('CaCertificate-db_S.pub') 
-    }
-})
+    ssl:false
+});
+
+
+
 
 
 // GET 
